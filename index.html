@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>诗人星图 - 中小学古诗词学习平台</title>
-    <meta name="description" content="中小学诗人星图 - 可视化展示诗人、诗词、朝代信息，助力古诗词学习">
+    <title>诗人星图 - 穿越千年的星辰对话</title>
+    <meta name="description" content="每一位诗人都是夜空中最亮的星，穿越千年时光，与你对话">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌟</text></svg>">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⭐</text></svg>">
 </head>
 <body>
     <!-- 头部导航 -->
     <header class="header">
         <div class="container">
-            <h1 class="logo">🌟 诗人星图</h1>
+            <h1 class="logo">⭐ 诗人星图</h1>
             <nav class="nav">
                 <a href="#star-map">星图</a>
                 <a href="#poet-list">诗人</a>
@@ -22,13 +22,37 @@
         </div>
     </header>
 
+    <!-- 英雄区域 - 浪漫主义宣言 -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">每一位诗人，都是夜空中最亮的星</h1>
+                <p class="hero-subtitle">
+                    穿越千年时光，与李白共饮月光，与苏轼同游赤壁<br>
+                    在诗词的星河里，遇见最美的中国
+                </p>
+                <div class="hero-quote">
+                    "人生代代无穷已，江月年年望相似" —— 张若虚
+                </div>
+                <p class="hero-desc">
+                    这里收录了中小学课本中的 25 位伟大诗人，他们如星辰般闪耀在历史的长河中。<br>
+                    点击每一颗星星，开启一场跨越时空的诗意对话。
+                </p>
+            </div>
+        </div>
+    </section>
+
     <!-- 星图展示区 -->
     <section id="star-map" class="star-map-section">
         <div class="container">
-            <h2 class="section-title">诗人星图</h2>
-            <p class="section-desc">点击星星查看诗人详情</p>
+            <h2 class="section-title">✨ 诗人星图</h2>
+            <p class="section-subtitle">仰望星空，每一颗星都在诉说千年的故事</p>
             <div id="star-map-container" class="star-map-container">
                 <canvas id="star-map-canvas"></canvas>
+            </div>
+            <div class="star-hint">
+                <span class="star-hint-icon">🌟</span>
+                <span>轻触星星，聆听诗人的千年吟唱</span>
             </div>
         </div>
     </section>
@@ -44,7 +68,8 @@
     <!-- 诗人列表 -->
     <section id="poet-list" class="poet-list-section">
         <div class="container">
-            <h2 class="section-title">诗人列表</h2>
+            <h2 class="section-title">📜 诗人名录</h2>
+            <p class="section-subtitle">按图索骥，寻找你心中的那颗星</p>
             <div class="filter-bar">
                 <select id="dynasty-filter" class="filter-select">
                     <option value="all">全部朝代</option>
@@ -55,7 +80,7 @@
                     <option value="middle">初中</option>
                     <option value="high">高中</option>
                 </select>
-                <input type="text" id="search-input" class="search-input" placeholder="搜索诗人...">
+                <input type="text" id="search-input" class="search-input" placeholder="搜索诗人、朝代、称号...">
             </div>
             <div id="poet-tags-container" class="poet-tags-container"></div>
         </div>
@@ -64,7 +89,8 @@
     <!-- 朝代时间轴 -->
     <section id="dynasty" class="dynasty-section">
         <div class="container">
-            <h2 class="section-title">朝代沿革</h2>
+            <h2 class="section-title">🏛️ 朝代沿革</h2>
+            <p class="section-subtitle">穿越历史长河，感受诗词的兴衰变迁</p>
             <div id="dynasty-timeline" class="dynasty-timeline"></div>
         </div>
     </section>
@@ -72,18 +98,27 @@
     <!-- 关于 -->
     <section id="about" class="about-section">
         <div class="container">
-            <h2 class="section-title">关于本项目</h2>
+            <h2 class="section-title">📖 关于本项目</h2>
             <div class="about-content">
-                <p>📚 <strong>诗人星图</strong> 是一个专为中小学生设计的古诗词学习平台，通过可视化的方式展示诗人、诗词和朝代信息。</p>
-                <p>🎯 <strong>特色功能：</strong></p>
+                <p>
+                    <strong>🌟 诗人星图</strong> 是一个专为中小学生设计的古诗词学习平台，通过可视化的方式展示诗人、诗词和朝代信息。
+                    我们相信，每一位诗人都是一颗独特的星星，他们的诗词是穿越千年的光芒。
+                </p>
+                <p><strong>🎯 特色功能：</strong></p>
                 <ul>
-                    <li>✨ 星图可视化 - 每位诗人都是夜空中的一颗星</li>
-                    <li>📖 完整诗词 - 包含课内必背和扩展阅读</li>
-                    <li>🏛️ 朝代脉络 - 清晰展示历史朝代沿革</li>
-                    <li>🎨 颜色分类 - 不同朝代用不同颜色标注</li>
-                    <li>📱 响应式设计 - 支持手机、平板、电脑</li>
+                    <li>✨ <strong>星图可视化</strong> - 每位诗人都是夜空中的一颗星，不同朝代以不同颜色标注</li>
+                    <li>📖 <strong>完整诗词</strong> - 包含课内必背和扩展阅读，感受完整的诗意世界</li>
+                    <li>🏛️ <strong>朝代脉络</strong> - 清晰展示历史朝代沿革，理解诗人所处的时代背景</li>
+                    <li>🎨 <strong>浪漫设计</strong> - 星空主题，沉浸式体验，让学习成为美的享受</li>
+                    <li>📱 <strong>响应式设计</strong> - 支持手机、平板、电脑各种设备</li>
                 </ul>
-                <p>🔗 <strong>开源地址：</strong><a href="https://github.com/luolinhan/poet-star-map" target="_blank">GitHub</a></p>
+                <p>
+                    <strong>🔗 开源地址：</strong>
+                    <a href="https://github.com/luolinhan/poet-star-map" target="_blank">GitHub</a>
+                </p>
+                <p style="margin-top: 2rem; text-align: center; color: var(--text-dim); font-style: italic;">
+                    "诗词是中华文化的瑰宝，愿这颗星图，照亮你与古人对话的路。"
+                </p>
             </div>
         </div>
     </section>
@@ -92,7 +127,11 @@
     <footer class="footer">
         <div class="container">
             <p>© 2026 诗人星图 | Made with ❤️ for Chinese Poetry Learning</p>
-            <p><a href="https://github.com/luolinhan" target="_blank">GitHub</a> · <a href="https://luolinhan.github.io/" target="_blank">个人主页</a></p>
+            <p>
+                <a href="https://github.com/luolinhan" target="_blank">GitHub</a> · 
+                <a href="https://luolinhan.github.io/" target="_blank">个人主页</a> ·
+                <a href="https://github.com/luolinhan/poet-star-map" target="_blank">项目源码</a>
+            </p>
         </div>
     </footer>
 
